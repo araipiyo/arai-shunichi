@@ -5,11 +5,37 @@ Not Lonely: The Perspective of a Japanese Guy
 - [Drinking Alone in Japan: A Cultural Art, Not a Red Flag](https://arai-shunichi.com/drinking_alone_in_japan)
 - [Fuzoku — Japan’s Institutionalized Sex Industry](https://arai-shunichi.com/fuzoku)
 
+## Selected Projects
+
+- [SVEJ — Software Value Engineering Japan](https://github.com/araipiyo/svej): Research and a developing body of knowledge (SVEBOK) for independent evaluation of software investments.
+- [Laos Craft Directory](https://laos-directory.com/): An independent guide to Lao crafts, shops and workshops in Luang Prabang and Vientiane.
+- [Daicho](https://github.com/araipiyo/daicho): An AI-first enterprise application framework project, currently focused on specifications for security, identity and auditability.
+- [Egalite](https://github.com/araipiyo/egalite): An open-source Ruby web application framework.
+- [Software Policy Institute](https://github.com/araipiyo/software-policy-institute): Research and technical analysis at the intersection of software and public policy.
+
 # ソフトウェア起業家 新井俊一
 
 こんにちは！ ソフトウェア起業家 新井俊一です。皆さんに自分のことを良く知って頂くために、自己紹介を作りました！
 
 XCREAM, 名刺管理のメイシー, 月額パンダ, 学校の達人 の4つの事業を運営している連続起業家です。
+
+# 近年の公開プロジェクト
+
+本業の製品開発に加え、ソフトウェア技術・経営、公共政策、文化などの分野で、個人の研究・開発プロジェクトにも取り組んでいます。
+
+## 研究・政策
+
+- **[Software Value Engineering Japan (SVEJ)](https://github.com/araipiyo/svej)** — 企業や公的機関のソフトウェア投資を、目的・機能・技術・経済性などの観点から独立評価するための方法論を研究するプロジェクト。知識体系 [SVEBOK](https://github.com/araipiyo/svej/blob/master/SVEBOK_v0.1_ja.md) の研究草案を公開しています。
+- **[Software Policy Institute](https://github.com/araipiyo/software-policy-institute)** — ソフトウェア技術と政策の交差領域について、技術的な論点整理や分析を行う研究活動です。
+
+## ソフトウェア開発
+
+- **[Daicho（台帳）](https://github.com/araipiyo/daicho)** — AIによる企業向け業務アプリケーションの開発を想定し、認証・権限管理・監査ログなどを基盤から設計するフレームワーク構想。仕様策定段階のプロジェクトです。
+- **[Egalite](https://github.com/araipiyo/egalite)** — 長年開発・利用しているオープンソースのRuby向けWebアプリケーションフレームワークです。
+
+## 文化・旅行
+
+- **[Laos Craft Directory](https://laos-directory.com/)** — ルアンパバーンとビエンチャンを中心に、ラオスの伝統工芸品、店舗、工房などを紹介する独立したディレクトリです。
 
 # 自己紹介
 
