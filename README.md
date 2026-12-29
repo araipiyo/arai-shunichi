@@ -7,9 +7,10 @@ Not Lonely: The Perspective of a Japanese Guy
 
 ## Selected Projects
 
+- [Nihon Kaizo Tairon — Reforming Japan](https://nihon-kaizo.org/): A collection of policy proposals that reexamines Japanese laws and institutions from the perspective of individual freedom and rights.
+- [Dokugaku — A Map of Knowledge for Self-Directed Learning](https://dokugaku.cc/): A searchable classification of academic disciplines and fields of knowledge, designed for independent learners.
 - [SVEJ — Software Value Engineering Japan](https://github.com/araipiyo/svej): Research and a developing body of knowledge (SVEBOK) for independent evaluation of software investments.
 - [Laos Craft Directory](https://laos-directory.com/): An independent guide to Lao crafts, shops and workshops in Luang Prabang and Vientiane.
-- [Daicho](https://github.com/araipiyo/daicho): An AI-first enterprise application framework project, currently focused on specifications for security, identity and auditability.
 - [Egalite](https://github.com/araipiyo/egalite): An open-source Ruby web application framework.
 - [Software Policy Institute](https://github.com/araipiyo/software-policy-institute): Research and technical analysis at the intersection of software and public policy.
 
@@ -21,16 +22,20 @@ XCREAM, 名刺管理のメイシー, 月額パンダ, 学校の達人 の4つの
 
 # 近年の公開プロジェクト
 
-本業の製品開発に加え、ソフトウェア技術・経営、公共政策、文化などの分野で、個人の研究・開発プロジェクトにも取り組んでいます。
+本業の製品開発に加え、ソフトウェア技術・経営、公共政策、教育、文化などの分野で、個人の研究・開発プロジェクトにも取り組んでいます。
 
 ## 研究・政策
 
+- **[日本改造大論](https://nihon-kaizo.org/)** — 市民の自由と権利を出発点に、日本の法制度・行政・経済政策などを問い直す政策提言集です。
 - **[Software Value Engineering Japan (SVEJ)](https://github.com/araipiyo/svej)** — 企業や公的機関のソフトウェア投資を、目的・機能・技術・経済性などの観点から独立評価するための方法論を研究するプロジェクト。知識体系 [SVEBOK](https://github.com/araipiyo/svej/blob/master/SVEBOK_v0.1_ja.md) の研究草案を公開しています。
 - **[Software Policy Institute](https://github.com/araipiyo/software-policy-institute)** — ソフトウェア技術と政策の交差領域について、技術的な論点整理や分析を行う研究活動です。
 
+## 教育・独学
+
+- **[独学目次大全](https://dokugaku.cc/)** — 独学者の視点から学問や知識を体系的に整理し、何を学ぶべきかを探索できる学問分類表です。現在、第三案を試験公開しています。
+
 ## ソフトウェア開発
 
-- **[Daicho（台帳）](https://github.com/araipiyo/daicho)** — AIによる企業向け業務アプリケーションの開発を想定し、認証・権限管理・監査ログなどを基盤から設計するフレームワーク構想。仕様策定段階のプロジェクトです。
 - **[Egalite](https://github.com/araipiyo/egalite)** — 長年開発・利用しているオープンソースのRuby向けWebアプリケーションフレームワークです。
 
 ## 文化・旅行
