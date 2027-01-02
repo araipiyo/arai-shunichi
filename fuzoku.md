@@ -1,3 +1,9 @@
+---
+layout: article
+title: "Fuzoku — Japan’s Institutionalized Sex Industry"
+description: "A cultural essay on the institutional structure of Japan’s sex industry."
+permalink: /fuzoku.html
+---
 # Fuzoku — Japan’s Institutionalized Sex Industry
 
 ## 1. Introduction – The Curtain Between Public and Private
