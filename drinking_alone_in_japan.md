@@ -1,3 +1,9 @@
+---
+layout: article
+title: "Drinking Alone in Japan: A Cultural Art, Not a Red Flag"
+description: "An essay on the social and cultural experience of drinking alone in Japan."
+permalink: /drinking_alone_in_japan.html
+---
 # Drinking Alone in Japan: A Cultural Art, Not a Red Flag
 
 ## 1. Introduction – Silence, Not Sadness
